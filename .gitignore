@@ -1,0 +1,18 @@
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+docs/**/pdf/*
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
