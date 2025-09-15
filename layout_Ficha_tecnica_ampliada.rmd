@@ -1,0 +1,52 @@
+---
+title: "Layout para Presentacion de la ficha técnica doctoral"
+output: github_document
+---
+
+
+## 🎨 Layout sugerido para tu presentación doctoral
+
+1. **Portada**
+
+   * Título del proyecto
+   * Tu nombre
+   * Programa doctoral y asesores
+
+2. **Motivación / Contexto**
+
+   * Problemas de FWI tradicionales: costo, ciclo-skip, soluciones no únicas
+   * Necesidad de nuevas arquitecturas híbridas física–IA
+
+3. **Objetivo General**
+
+   * Desarrollar un marco de *GANs Físicamente Informadas* con sesgo relacional y razonamiento multivía.
+
+4. **Componentes Clave**
+
+   * GANs → generación de soluciones plausibles
+   * PINNs → consistencia física
+   * Sesgo Relacional → conectividad topológica
+   * CoT Multivía → exploración de múltiples soluciones
+   * Cuantización → eficiencia estructural
+
+5. **Metodología (Roadmap en fases)**
+
+   * **Fase 1:** Implementación baseline (PINNs, XPINNs, SeparationPINN)
+   * **Fase 2:** Integración de sesgo relacional + CoCT
+   * **Fase 3:** Arquitectura PI-GAN híbrida validada con **OpenFWI datasets**
+   * **Fase 4:** Evaluación en escenarios de energía en Tabasco y proyección internacional
+
+6. **Resultados Esperados**
+
+   * Nuevo framework PI-GAN con sesgo relacional
+   * Validación cuantitativa y cualitativa (métricas físicas + estructurales)
+   * Contribución a exploración geofísica y aplicaciones en industria energética
+
+7. **Impacto**
+
+   * Beneficios académicos (publicaciones, estado del arte)
+   * Beneficios industriales (optimización de exploración en Tabasco)
+   * Proyección internacional
+
+---
+
